@@ -1,0 +1,3 @@
+MAINTENANCE_AGENCY_ID,TABLE_ID,NAME,CODE,DESCRIPTION,HAS_OPEN_COLUMNS,HAS_OPEN_ROWS,HAS_OPEN_SHEETS,VALID_FROM,VALID_TO
+FREEBIRD,F_01.02,Balance Sheet Statement [Statement of Financial Position]: Liabilities,F_01.02,Balance Sheet Statement [Statement of Financial Position]: Liabilities,False,False,False,2026-03-01,9999-12-31
+FREEBIRD,F_01.02.dp,Data points Balance Sheet Statement [Statement of Financial Position]: Liabilities,F_01.02.dp,Data points Balance Sheet Statement [Statement of Financial Position]: Liabilities,False,False,False,2026-03-01,9999-12-31

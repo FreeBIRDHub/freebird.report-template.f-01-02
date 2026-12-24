@@ -1,0 +1,83 @@
+MAINTENANCE_AGENCY_ID,HEADER_ID,TABLE_ID,DIRECTION,CODE,LABEL,VALID_FROM,VALID_TO
+FREEBIRD,F_01.02.dp_X0010,F_01.02.dp,X,0010,Carrying amount,2026-03-01,9999-12-31
+FREEBIRD,F_01.02.dp_Y0010,F_01.02.dp,Y,0010,Financial liabilities held for trading,2026-03-01,9999-12-31
+FREEBIRD,F_01.02.dp_Y0020,F_01.02.dp,Y,0020,Derivatives,2026-03-01,9999-12-31
+FREEBIRD,F_01.02.dp_Y0030,F_01.02.dp,Y,0030,Short positions,2026-03-01,9999-12-31
+FREEBIRD,F_01.02.dp_Y0040,F_01.02.dp,Y,0040,Deposits,2026-03-01,9999-12-31
+FREEBIRD,F_01.02.dp_Y0050,F_01.02.dp,Y,0050,Debt securities issued,2026-03-01,9999-12-31
+FREEBIRD,F_01.02.dp_Y0060,F_01.02.dp,Y,0060,Other financial liabilities,2026-03-01,9999-12-31
+FREEBIRD,F_01.02.dp_Y0061,F_01.02.dp,Y,0061,Trading financial liabilities,2026-03-01,9999-12-31
+FREEBIRD,F_01.02.dp_Y0062,F_01.02.dp,Y,0062,Derivatives,2026-03-01,9999-12-31
+FREEBIRD,F_01.02.dp_Y0063,F_01.02.dp,Y,0063,Short positions,2026-03-01,9999-12-31
+FREEBIRD,F_01.02.dp_Y0064,F_01.02.dp,Y,0064,Deposits,2026-03-01,9999-12-31
+FREEBIRD,F_01.02.dp_Y0065,F_01.02.dp,Y,0065,Debt securities issued,2026-03-01,9999-12-31
+FREEBIRD,F_01.02.dp_Y0066,F_01.02.dp,Y,0066,Other financial liabilities,2026-03-01,9999-12-31
+FREEBIRD,F_01.02.dp_Y0070,F_01.02.dp,Y,0070,Financial liabilities designated at fair value through profit or loss,2026-03-01,9999-12-31
+FREEBIRD,F_01.02.dp_Y0080,F_01.02.dp,Y,0080,Deposits,2026-03-01,9999-12-31
+FREEBIRD,F_01.02.dp_Y0090,F_01.02.dp,Y,0090,Debt securities issued,2026-03-01,9999-12-31
+FREEBIRD,F_01.02.dp_Y0100,F_01.02.dp,Y,0100,Other financial liabilities,2026-03-01,9999-12-31
+FREEBIRD,F_01.02.dp_Y0110,F_01.02.dp,Y,0110,Financial liabilities measured at amortised cost,2026-03-01,9999-12-31
+FREEBIRD,F_01.02.dp_Y0120,F_01.02.dp,Y,0120,Deposits,2026-03-01,9999-12-31
+FREEBIRD,F_01.02.dp_Y0130,F_01.02.dp,Y,0130,Debt securities issued,2026-03-01,9999-12-31
+FREEBIRD,F_01.02.dp_Y0140,F_01.02.dp,Y,0140,Other financial liabilities,2026-03-01,9999-12-31
+FREEBIRD,F_01.02.dp_Y0141,F_01.02.dp,Y,0141,Non-trading non-derivative financial liabilities measured at a cost-based method,2026-03-01,9999-12-31
+FREEBIRD,F_01.02.dp_Y0142,F_01.02.dp,Y,0142,Deposits,2026-03-01,9999-12-31
+FREEBIRD,F_01.02.dp_Y0143,F_01.02.dp,Y,0143,Debt securities issued,2026-03-01,9999-12-31
+FREEBIRD,F_01.02.dp_Y0144,F_01.02.dp,Y,0144,Other financial liabilities,2026-03-01,9999-12-31
+FREEBIRD,F_01.02.dp_Y0150,F_01.02.dp,Y,0150,Derivatives – Hedge accounting,2026-03-01,9999-12-31
+FREEBIRD,F_01.02.dp_Y0160,F_01.02.dp,Y,0160,Fair value changes of the hedged items in portfolio hedge of interest rate risk,2026-03-01,9999-12-31
+FREEBIRD,F_01.02.dp_Y0170,F_01.02.dp,Y,0170,Provisions,2026-03-01,9999-12-31
+FREEBIRD,F_01.02.dp_Y0175,F_01.02.dp,Y,0175,Funds for general banking risks [if presented within liabilities],2026-03-01,9999-12-31
+FREEBIRD,F_01.02.dp_Y0180,F_01.02.dp,Y,0180,Pension and other post employment defined benefit obligations,2026-03-01,9999-12-31
+FREEBIRD,F_01.02.dp_Y0220,F_01.02.dp,Y,0220,Commitments and guarantees given,2026-03-01,9999-12-31
+FREEBIRD,F_01.02.dp_Y0240,F_01.02.dp,Y,0240,Tax liabilities,2026-03-01,9999-12-31
+FREEBIRD,F_01.02.dp_Y0250,F_01.02.dp,Y,0250,Current tax liabilities,2026-03-01,9999-12-31
+FREEBIRD,F_01.02.dp_Y0260,F_01.02.dp,Y,0260,Deferred tax liabilities,2026-03-01,9999-12-31
+FREEBIRD,F_01.02.dp_Y0270,F_01.02.dp,Y,0270,Share capital repayable on demand,2026-03-01,9999-12-31
+FREEBIRD,F_01.02.dp_Y0280,F_01.02.dp,Y,0280,Other liabilities,2026-03-01,9999-12-31
+FREEBIRD,F_01.02.dp_Y0290,F_01.02.dp,Y,0290,Liabilities included in disposal groups classified as held for sale,2026-03-01,9999-12-31
+FREEBIRD,F_01.02.dp_Y0295,F_01.02.dp,Y,0295,Haircuts for trading liabilities at fair value,2026-03-01,9999-12-31
+FREEBIRD,F_01.02.dp_Y0300,F_01.02.dp,Y,0300,Total liabilities,2026-03-01,9999-12-31
+FREEBIRD,F_01.02_X0010,F_01.02,X,0010,Carrying amount,2026-03-01,9999-12-31
+FREEBIRD,F_01.02_Y0010,F_01.02,Y,0010,Financial liabilities held for trading,2026-03-01,9999-12-31
+FREEBIRD,F_01.02_Y0020,F_01.02,Y,0020,Derivatives,2026-03-01,9999-12-31
+FREEBIRD,F_01.02_Y0030,F_01.02,Y,0030,Short positions,2026-03-01,9999-12-31
+FREEBIRD,F_01.02_Y0040,F_01.02,Y,0040,Deposits,2026-03-01,9999-12-31
+FREEBIRD,F_01.02_Y0050,F_01.02,Y,0050,Debt securities issued,2026-03-01,9999-12-31
+FREEBIRD,F_01.02_Y0060,F_01.02,Y,0060,Other financial liabilities,2026-03-01,9999-12-31
+FREEBIRD,F_01.02_Y0061,F_01.02,Y,0061,Trading financial liabilities,2026-03-01,9999-12-31
+FREEBIRD,F_01.02_Y0062,F_01.02,Y,0062,Derivatives,2026-03-01,9999-12-31
+FREEBIRD,F_01.02_Y0063,F_01.02,Y,0063,Short positions,2026-03-01,9999-12-31
+FREEBIRD,F_01.02_Y0064,F_01.02,Y,0064,Deposits,2026-03-01,9999-12-31
+FREEBIRD,F_01.02_Y0065,F_01.02,Y,0065,Debt securities issued,2026-03-01,9999-12-31
+FREEBIRD,F_01.02_Y0066,F_01.02,Y,0066,Other financial liabilities,2026-03-01,9999-12-31
+FREEBIRD,F_01.02_Y0070,F_01.02,Y,0070,Financial liabilities designated at fair value through profit or loss,2026-03-01,9999-12-31
+FREEBIRD,F_01.02_Y0080,F_01.02,Y,0080,Deposits,2026-03-01,9999-12-31
+FREEBIRD,F_01.02_Y0090,F_01.02,Y,0090,Debt securities issued,2026-03-01,9999-12-31
+FREEBIRD,F_01.02_Y0100,F_01.02,Y,0100,Other financial liabilities,2026-03-01,9999-12-31
+FREEBIRD,F_01.02_Y0110,F_01.02,Y,0110,Financial liabilities measured at amortised cost,2026-03-01,9999-12-31
+FREEBIRD,F_01.02_Y0120,F_01.02,Y,0120,Deposits,2026-03-01,9999-12-31
+FREEBIRD,F_01.02_Y0130,F_01.02,Y,0130,Debt securities issued,2026-03-01,9999-12-31
+FREEBIRD,F_01.02_Y0140,F_01.02,Y,0140,Other financial liabilities,2026-03-01,9999-12-31
+FREEBIRD,F_01.02_Y0141,F_01.02,Y,0141,Non-trading non-derivative financial liabilities measured at a cost-based method,2026-03-01,9999-12-31
+FREEBIRD,F_01.02_Y0142,F_01.02,Y,0142,Deposits,2026-03-01,9999-12-31
+FREEBIRD,F_01.02_Y0143,F_01.02,Y,0143,Debt securities issued,2026-03-01,9999-12-31
+FREEBIRD,F_01.02_Y0144,F_01.02,Y,0144,Other financial liabilities,2026-03-01,9999-12-31
+FREEBIRD,F_01.02_Y0150,F_01.02,Y,0150,Derivatives – Hedge accounting,2026-03-01,9999-12-31
+FREEBIRD,F_01.02_Y0160,F_01.02,Y,0160,Fair value changes of the hedged items in portfolio hedge of interest rate risk,2026-03-01,9999-12-31
+FREEBIRD,F_01.02_Y0170,F_01.02,Y,0170,Provisions,2026-03-01,9999-12-31
+FREEBIRD,F_01.02_Y0175,F_01.02,Y,0175,Funds for general banking risks [if presented within liabilities],2026-03-01,9999-12-31
+FREEBIRD,F_01.02_Y0180,F_01.02,Y,0180,Pension and other post employment defined benefit obligations,2026-03-01,9999-12-31
+FREEBIRD,F_01.02_Y0190,F_01.02,Y,0190,Other long term employee benefits,2026-03-01,9999-12-31
+FREEBIRD,F_01.02_Y0200,F_01.02,Y,0200,Restructuring,2026-03-01,9999-12-31
+FREEBIRD,F_01.02_Y0210,F_01.02,Y,0210,Pending legal issues and tax litigation,2026-03-01,9999-12-31
+FREEBIRD,F_01.02_Y0220,F_01.02,Y,0220,Commitments and guarantees given,2026-03-01,9999-12-31
+FREEBIRD,F_01.02_Y0230,F_01.02,Y,0230,Other provisions,2026-03-01,9999-12-31
+FREEBIRD,F_01.02_Y0240,F_01.02,Y,0240,Tax liabilities,2026-03-01,9999-12-31
+FREEBIRD,F_01.02_Y0250,F_01.02,Y,0250,Current tax liabilities,2026-03-01,9999-12-31
+FREEBIRD,F_01.02_Y0260,F_01.02,Y,0260,Deferred tax liabilities,2026-03-01,9999-12-31
+FREEBIRD,F_01.02_Y0270,F_01.02,Y,0270,Share capital repayable on demand,2026-03-01,9999-12-31
+FREEBIRD,F_01.02_Y0280,F_01.02,Y,0280,Other liabilities,2026-03-01,9999-12-31
+FREEBIRD,F_01.02_Y0290,F_01.02,Y,0290,Liabilities included in disposal groups classified as held for sale,2026-03-01,9999-12-31
+FREEBIRD,F_01.02_Y0295,F_01.02,Y,0295,Haircuts for trading liabilities at fair value,2026-03-01,9999-12-31
+FREEBIRD,F_01.02_Y0300,F_01.02,Y,0300,Total liabilities,2026-03-01,9999-12-31
